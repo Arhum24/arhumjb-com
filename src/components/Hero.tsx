@@ -32,6 +32,13 @@ export default function Hero() {
       const timer = $<HTMLSpanElement>(".timer-value");
       const speed = $<SVGGElement>(".speed");
       const wheels = Array.from(el.querySelectorAll<SVGGElement>(".wheel"));
+      const wheelHubs = ["68 62", "248 65"];
+      const wheelRotation = { value: 0 };
+      const updateWheels = () => {
+        wheels.forEach((wheel, index) => {
+          wheel.setAttribute("transform", `rotate(${wheelRotation.value} ${wheelHubs[index]})`);
+        });
+      };
 
       const carW = () => carWrap.getBoundingClientRect().width;
       const heroLeft = () => el.getBoundingClientRect().left;
@@ -46,10 +53,6 @@ export default function Hero() {
 
       mm.add("(prefers-reduced-motion: no-preference)", () => {
         timer.textContent = formatLap(0);
-
-        // Pin each wheel's pivot to its own hub, in the car SVG's coordinates.
-        gsap.set(wheels[0], { svgOrigin: "68 62" });  // rear hub
-        gsap.set(wheels[1], { svgOrigin: "248 65" }); // front hub
 
         const tl = gsap.timeline({
           defaults: { ease: "none" },
@@ -72,8 +75,8 @@ export default function Hero() {
         // The car accelerates to the line, then brakes after crossing.
         tl.fromTo(carWrap, { x: () => -carW() * 1.3 }, { x: crossX, ease: "power2.in", duration: 0.8 }, 0)
           .to(carWrap, { x: endX, ease: "power3.out", duration: 0.2 }, 0.8)
-          .to(wheels, { rotation: 2000, ease: "power2.in", duration: 0.8 }, 0)
-          .to(wheels, { rotation: 2300, ease: "power3.out", duration: 0.2 }, 0.8)
+          .to(wheelRotation, { value: 2000, onUpdate: updateWheels, ease: "power2.in", duration: 0.8 }, 0)
+          .to(wheelRotation, { value: 2300, onUpdate: updateWheels, ease: "power3.out", duration: 0.2 }, 0.8)
           .to(dash, { backgroundPositionX: "-2400px", ease: "power2.in", duration: 0.8 }, 0)
           .to(dash, { backgroundPositionX: "-2700px", ease: "power3.out", duration: 0.2 }, 0.8)
           .fromTo(speed, { opacity: 0 }, { opacity: 1, duration: 0.5 }, 0)
