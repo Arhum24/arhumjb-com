@@ -12,7 +12,7 @@ export const profile = {
   links: {
     github: "https://github.com/Arhum24",
     linkedin: "", // TODO: paste your LinkedIn profile URL
-    email: "", // TODO: optional, e.g. "hello@arhumjb.com" once email routing is set up
+    email: "arhumj.b@gmail.com",
     source: "https://github.com/Arhum24/arhumjb-com",
   },
 };
