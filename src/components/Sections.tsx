@@ -67,7 +67,11 @@ export function Projects() {
         <ul className="rows block-body">
           {projects.map((p) => (
             <li key={p.name}>
-              <a className="row-title" href={p.href} {...ext}>{p.name}</a>
+              {p.href ? (
+                <a className="row-title" href={p.href} {...ext}>{p.name}</a>
+              ) : (
+                <span className="row-title">{p.name}</span>
+              )}
               <p>{p.blurb}</p>
               <p className="stack">{p.stack.join(", ")}</p>
             </li>

@@ -49,7 +49,7 @@ export const experience: Role[] = [
   },
 ];
 
-export type Project = { name: string; href: string; blurb: string; stack: string[] };
+export type Project = { name: string; href?: string; blurb: string; stack: string[] };
 
 export const projects: Project[] = [
   {
@@ -58,6 +58,12 @@ export const projects: Project[] = [
     blurb:
       "This site. A single page built with Vite, React and GSAP, where scrolling drives a car across the finish line. Deployed on Cloudflare.",
     stack: ["TypeScript", "React", "GSAP", "Cloudflare"],
+  },
+  {
+    name: "BioAI: Medical Imaging Prototype",
+    blurb:
+      "A 2020 three-person university prototype combining patient and appointment workflows with biopsy and chest X-ray analysis. My focus was medical-lab image preparation and augmentation, custom biopsy-model training, and UI, with contributions across the stack. The team recalls about 85% validation accuracy on a 100-image biopsy set; the repository contains no evaluation report. The demo showed X-ray conditions with heatmaps. React and Node.js ran on free-tier Heroku, with Django inference tunneled through ngrok. An academic prototype, not clinically validated.",
+    stack: ["React", "React Native", "Node.js", "Django", "Python", "Keras", "Heroku", "ngrok"],
   },
 ];
 
