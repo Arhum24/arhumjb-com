@@ -53,6 +53,13 @@ export type Project = { name: string; href?: string; blurb: string; stack: strin
 
 export const projects: Project[] = [
   {
+    name: "pit-wall: F1 Telemetry Replay",
+    href: "https://github.com/Arhum24/pit-wall",
+    blurb:
+      "A Go CLI and replay engine for historical Formula 1 telemetry. Queries the OpenF1 API and emits timestamp-ordered JSON samples at adjustable playback speeds, providing repeatable input for observability experiments.",
+    stack: ["Go", "OpenF1 API", "JSON", "GitHub Actions"],
+  },
+  {
     name: "arhumjb.com",
     href: "https://github.com/Arhum24/arhumjb-com",
     blurb:
