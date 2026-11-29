@@ -44,7 +44,7 @@ export function Experience() {
             <article className="role" key={r.role + r.org}>
               <h3>{r.role}</h3>
               <p className="meta">
-                {r.org}, {r.place}. <time>{r.period}</time>
+                {r.org}{r.place ? `, ${r.place}` : ""}. <time>{r.period}</time>
               </p>
               <ul>
                 {r.points.map((pt) => (

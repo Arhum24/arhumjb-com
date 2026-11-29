@@ -39,15 +39,44 @@ export function Gantry() {
   return (
     <svg viewBox="0 0 200 240" aria-hidden="true" focusable="false">
       <defs>
-        <pattern id="checker" width="20" height="20" patternUnits="userSpaceOnUse">
+        <pattern id="flag-checker" width="20" height="20" patternUnits="userSpaceOnUse">
           <rect width="20" height="20" fill="#0B1620" />
-          <rect width="10" height="10" fill="#F3F6F7" />
-          <rect x="10" y="10" width="10" height="10" fill="#F3F6F7" />
+          <path d="M0 0H10V10H0ZM10 10H20V20H10Z" fill="#F3F6F7" />
         </pattern>
       </defs>
       <rect x="6" y="40" width="8" height="200" fill="#8E9AA2" />
       <rect x="186" y="40" width="8" height="200" fill="#8E9AA2" />
-      <rect x="0" y="20" width="200" height="40" fill="url(#checker)" stroke="#F3F6F7" strokeWidth="2" />
+      <rect x="0" y="20" width="200" height="40" fill="url(#flag-checker)" />
+      <rect x="0" y="20" width="200" height="40" fill="none" stroke="#F3F6F7" strokeWidth="2" />
+    </svg>
+  );
+}
+
+export function Grandstand() {
+  return (
+    <svg viewBox="0 0 640 240" aria-hidden="true" focusable="false">
+      <path d="M34 76L132 22H538L610 76Z" fill="#D8E0E4" opacity="0.88" />
+      <path d="M34 76L132 22H538L610 76" fill="none" stroke="#F3F6F7" strokeWidth="5" />
+      <path d="M55 82H585L620 218H20Z" fill="#102333" fillOpacity="0.88" stroke="#8E9AA2" strokeWidth="3" />
+      <path d="M42 126H596M32 170H608" stroke="#8E9AA2" strokeWidth="4" />
+      <path d="M112 79V214M528 79V214M253 79V214M390 79V214" stroke="#6F858F" strokeWidth="3" />
+      <g fill="#00D2BE">
+        <circle cx="78" cy="106" r="6" /><circle cx="116" cy="106" r="6" /><circle cx="154" cy="106" r="6" />
+        <circle cx="192" cy="106" r="6" /><circle cx="230" cy="106" r="6" /><circle cx="268" cy="106" r="6" />
+        <circle cx="306" cy="106" r="6" /><circle cx="344" cy="106" r="6" /><circle cx="382" cy="106" r="6" />
+        <circle cx="420" cy="106" r="6" /><circle cx="458" cy="106" r="6" /><circle cx="496" cy="106" r="6" />
+        <circle cx="86" cy="150" r="6" /><circle cx="128" cy="150" r="6" /><circle cx="170" cy="150" r="6" />
+        <circle cx="212" cy="150" r="6" /><circle cx="254" cy="150" r="6" /><circle cx="296" cy="150" r="6" />
+        <circle cx="338" cy="150" r="6" /><circle cx="380" cy="150" r="6" /><circle cx="422" cy="150" r="6" />
+        <circle cx="464" cy="150" r="6" /><circle cx="506" cy="150" r="6" /><circle cx="548" cy="150" r="6" />
+      </g>
+      <g fill="#F3F6F7">
+        <circle cx="98" cy="108" r="5" /><circle cx="173" cy="108" r="5" /><circle cx="249" cy="108" r="5" />
+        <circle cx="325" cy="108" r="5" /><circle cx="401" cy="108" r="5" /><circle cx="477" cy="108" r="5" />
+        <circle cx="107" cy="152" r="5" /><circle cx="191" cy="152" r="5" /><circle cx="275" cy="152" r="5" />
+        <circle cx="359" cy="152" r="5" /><circle cx="443" cy="152" r="5" /><circle cx="527" cy="152" r="5" />
+      </g>
+      <path d="M20 218H620" stroke="#C9D1D6" strokeWidth="5" />
     </svg>
   );
 }
@@ -73,7 +102,7 @@ export function Car() {
         d="M26 66L32 50L84 44L108 26L130 24L142 40L196 44L266 56L306 62L306 67L26 67Z"
       />
       <path d="M52 56L262 60" stroke="#00D2BE" strokeWidth="3.5" strokeLinecap="round" />
-      <text x="102" y="42" fontFamily="Archivo, Arial, sans-serif" fontWeight="800" fontSize="11" fill="#0F1A21">12</text>
+      <text x="102" y="42" fontFamily="Archivo, Arial, sans-serif" fontWeight="800" fontSize="11" fill="#0F1A21">24</text>
 
       {/* halo and helmet */}
       <path d="M142 40Q152 26 172 42" fill="none" stroke="#161F26" strokeWidth="3" />

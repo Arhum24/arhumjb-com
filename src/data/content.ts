@@ -30,11 +30,21 @@ export const experience: Role[] = [
     role: "Senior Software Engineer and Tech Lead",
     org: "Providence",
     place: "Seattle area",
-    period: "TODO: start year to present",
+    period: "2024-present",
     points: [
       "Lead telemetry, monitoring and alerting for data that spans systems across the enterprise.",
-      "Make mission-critical services observable so problems are reported and handled quickly, before they affect caregivers or the people in their care.",
-      "Set technical direction for the team and build new capabilities from the ground up. TODO: add one measurable result you can share publicly.",
+      "Built an in-house observability platform and brought it to production within six months, avoiding renewal of $1M+ in third-party platform contracts and saving the organization money.",
+      "Lead automation and harness initiatives using internally provisioned LLMs to increase velocity across teams in the pillar, and own moonshot efforts in previously unexplored domains focused on saving organizational time, money, and resources.",
+    ],
+  },
+  {
+    role: "Software Engineer",
+    org: "Replenium Inc",
+    place: "",
+    period: "2020-2024",
+    points: [
+      "Built UI and backend microservices for a grocery retail application plug-in that enables automatic replenishment.",
+      "Handled retail client integrations and on-call support for the application.",
     ],
   },
 ];
@@ -48,12 +58,6 @@ export const projects: Project[] = [
     blurb:
       "This site. A single page built with Vite, React and GSAP, where scrolling drives a car across the finish line. Deployed on Cloudflare.",
     stack: ["TypeScript", "React", "GSAP", "Cloudflare"],
-  },
-  {
-    name: "TODO: your next project",
-    href: "https://github.com/Arhum24",
-    blurb: "TODO: one or two sentences on what it does and why you built it.",
-    stack: ["TODO"],
   },
 ];
 

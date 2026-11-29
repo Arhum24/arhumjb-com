@@ -3,17 +3,17 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { profile } from "../data/content";
-import { Car, Gantry, Mountains } from "./Scene";
+import { Car, Gantry, Grandstand, Mountains } from "./Scene";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
-const LAP_MS = 72345; // the "lap time" shown when the car crosses the line
+const LAP_MS = 84970; // the "lap time" shown when the car crosses the line
 
 const formatLap = (ms: number) => {
   const m = Math.floor(ms / 60000);
   const s = Math.floor((ms % 60000) / 1000);
-  const r = Math.floor(ms % 1000);
-  return `${m}:${String(s).padStart(2, "0")}.${String(r).padStart(3, "0")}`;
+  const hundredths = Math.floor((ms % 1000) / 10);
+  return `${m}:${String(s).padStart(2, "0")}:${String(hundredths).padStart(2, "0")}`;
 };
 
 export default function Hero() {
@@ -104,6 +104,10 @@ export default function Hero() {
     <section className="hero" ref={root} aria-label="Introduction">
       <div className="sun" aria-hidden="true" />
       <Mountains />
+      <p className="backdrop-name" aria-hidden="true">{profile.name.toUpperCase()}</p>
+      <div className="grandstand">
+        <Grandstand />
+      </div>
 
       <div className="hero-copy">
         <h1>{profile.name}</h1>

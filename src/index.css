@@ -53,6 +53,18 @@ a:hover { text-decoration-thickness: 2px; }
 .layer-far { height: 58vh; }
 .layer-mid { height: 44vh; }
 .layer-near { height: 26vh; }
+.backdrop-name {
+  position: absolute; top: 47%; left: 50%; transform: translate(-50%, -50%);
+  color: rgba(243, 246, 247, 0.09); font-family: var(--display);
+  font-size: clamp(5rem, 15vw, 14rem); font-weight: 800;
+  letter-spacing: -0.08em; line-height: 0.85; white-space: nowrap;
+  pointer-events: none;
+}
+.grandstand {
+  position: absolute; left: clamp(0.75rem, 3vw, 2.5rem); bottom: 11vh;
+  width: clamp(280px, 50vw, 660px); opacity: 0.9;
+}
+.grandstand svg { display: block; width: 100%; height: auto; }
 
 .hero-copy {
   position: absolute;
@@ -149,6 +161,7 @@ a:hover { text-decoration-thickness: 2px; }
 .lead { font-size: 1.25rem; line-height: 1.6; }
 
 .role { padding-left: 1.5rem; border-left: 2px solid var(--rule); position: relative; }
+.role + .role { margin-top: 2rem; }
 .role::before {
   content: ""; position: absolute; left: -7px; top: 0.4rem;
   width: 12px; height: 12px; border-radius: 50%; background: var(--teal-ink);
