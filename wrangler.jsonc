@@ -2,6 +2,8 @@
   "name": "arhumjb-com",
   "compatibility_date": "2026-11-26",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    "html_handling": "none",
+    "not_found_handling": "single-page-application"
   }
 }
