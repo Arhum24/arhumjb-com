@@ -52,6 +52,7 @@ export function Experience() {
                   <li key={pt}>{pt}</li>
                 ))}
               </ul>
+              {r.stack.length > 0 && <p className="stack">{r.stack.join(", ")}</p>}
             </article>
           ))}
         </div>

@@ -171,6 +171,7 @@ a:hover { text-decoration-thickness: 2px; }
 .role ul { margin: 1rem 0 0; padding-left: 1.1rem; }
 .role li + li { margin-top: 0.5rem; }
 .role li::marker { color: var(--teal-ink); }
+.role .stack { margin-top: 1rem; }
 
 .rows { list-style: none; margin: 0; padding: 0; }
 .rows li { padding: 1.25rem 0; border-top: 1px solid var(--rule); }

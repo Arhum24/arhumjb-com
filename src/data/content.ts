@@ -4,7 +4,7 @@ export const profile = {
   tagline:
     "I build the telemetry, monitoring and alerting that help healthcare teams fix critical problems before they reach the people giving and receiving care.",
   about: [
-    "I'm a senior software engineer and tech lead at Providence in the Seattle area. My team owns telemetry, monitoring and alerting for cross-relational data across the enterprise, so mission-critical systems can be reported on and dealt with quickly, before a caregiver or a patient feels the impact.",
+    "I'm a senior software engineer and tech lead at Providence Health and Services in the Seattle area. My team owns telemetry, monitoring and alerting for enterprise operational systems, helping teams identify and resolve issues quickly.",
     "I like building things from the ground up. Away from the keyboard I'm usually watching Formula 1 (Mercedes, always), chasing a good coffee or a good meal, or heading for the mountains.",
   ],
   links: {
@@ -21,18 +21,29 @@ export type Role = {
   place: string;
   period: string;
   points: string[];
+  stack: string[];
 };
 
 export const experience: Role[] = [
   {
     role: "Senior Software Engineer and Tech Lead",
-    org: "Providence",
+    org: "Providence Health and Services",
     place: "Seattle area",
-    period: "2024-present",
+    period: "March 2024 to present",
     points: [
-      "Lead telemetry, monitoring and alerting for data that spans systems across the enterprise.",
-      "Built an in-house observability platform and brought it to production within six months, avoiding renewal of $1M+ in third-party platform contracts and saving the organization money.",
-      "Lead automation and harness initiatives using internally provisioned LLMs to increase velocity across teams in the pillar, and own moonshot efforts in previously unexplored domains focused on saving organizational time, money, and resources.",
+      "Own an enterprise observability platform built on Observe, centralizing operational telemetry from Microsoft Teams call data, ControlUp synthetic data, and SD-WAN Prometheus metrics through OpenTelemetry collectors, HTTP APIs, and Azure Function Apps with Managed Identity.",
+      "Run 8 production data pipelines ingesting about 200 GB per day, onboarding roughly three teams per quarter and extending coverage to cybersecurity datasets.",
+      "Built a cross-dataset correlation engine that surfaces service degradation and compliance breaches enterprise-wide and creates ServiceNow incidents for major events.",
+      "Set ingestion strategy for each onboarding team and publish guides, standards, and best practices for consistent platform adoption.",
+      "Promoted to Tech Lead in January 2025, providing technical direction, strategic alignment, and mentoring across senior engineers.",
+      "Build Harness automations that increase delivery velocity across the pillar and lead moonshot efforts using provisioned LLMs to save time, money, and resources in unexplored domains.",
+      "Built and productionized an in-house dashboarding, data-shaping, and alerting app within six months, delivering more than $1M in organizational savings.",
+      "Delivered invoice-processing workflows with PDF parsing and anomaly detection for the invoice payments team.",
+    ],
+    stack: [
+      "Go", "Azure", "AKS", "Key Vault", "Application Insights", "Argo CD",
+      "JFrog Artifactory", "GitHub", "GitHub Actions", "Harness",
+      "Snowflake", "Observe", "Vite", "React",
     ],
   },
   {
@@ -44,6 +55,7 @@ export const experience: Role[] = [
       "Built UI and backend microservices for a grocery retail application plug-in that enables automatic replenishment.",
       "Handled retail client integrations and on-call support for the application.",
     ],
+    stack: [],
   },
 ];
 
