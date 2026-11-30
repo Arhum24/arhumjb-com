@@ -198,5 +198,7 @@ a:hover { text-decoration-thickness: 2px; }
 @media (max-width: 760px) {
   .block .wrap { grid-template-columns: 1fr; }
   .nav-name { display: none; }
-  .nav ul { gap: 0.9rem; font-size: 0.85rem; }
+  .nav ul { flex-wrap: wrap; justify-content: flex-end; gap: 0.4rem 0.8rem; font-size: 0.8rem; }
+  .nav ul li { flex: 0 0 auto; }
+  .nav ul a { white-space: nowrap; }
 }

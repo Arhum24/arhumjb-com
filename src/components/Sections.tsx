@@ -1,4 +1,4 @@
-import { profile, experience, projects, openSourceContributions, writing } from "../data/content";
+import { profile, experience, projects, writing } from "../data/content";
 
 const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 
@@ -10,8 +10,7 @@ export function Nav() {
         <ul>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#open-source">Open Source</a></li>
-          <li><a href="#writing">Writing</a></li>
+          <li><a href="#writing">Writing and open source</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -45,14 +44,14 @@ export function Experience() {
             <article className="role" key={r.role + r.org}>
               <h3>{r.role}</h3>
               <p className="meta">
-                {r.org}{r.place ? `, ${r.place}` : ""}. <time>{r.period}</time>
+                {[r.org, r.place].filter(Boolean).join(", ").replace(/\.$/, "")}. <time>{r.period}</time>
               </p>
               <ul>
                 {r.points.map((pt) => (
                   <li key={pt}>{pt}</li>
                 ))}
               </ul>
-              {r.stack.length > 0 && <p className="stack">{r.stack.join(", ")}</p>}
+              {r.stack?.length ? <p className="stack">{r.stack.join(", ")}</p> : null}
             </article>
           ))}
         </div>
@@ -84,30 +83,11 @@ export function Projects() {
   );
 }
 
-export function OpenSource() {
-  return (
-    <section className="block" id="open-source">
-      <div className="wrap">
-        <h2>Open Source</h2>
-        <ul className="rows block-body">
-          {openSourceContributions.map((contribution) => (
-            <li key={contribution.href}>
-              <a className="row-title" href={contribution.href} {...ext}>{contribution.title}</a>
-              <p>{contribution.blurb}</p>
-              <p className="stack">{contribution.project}, merged {contribution.year}</p>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  );
-}
-
 export function Writing() {
   return (
     <section className="block" id="writing">
       <div className="wrap">
-        <h2>Writing</h2>
+        <h2>Writing and open source</h2>
         {writing.length === 0 ? (
           <p className="empty block-body">Articles and publications will appear here.</p>
         ) : (
@@ -126,7 +106,8 @@ export function Writing() {
 }
 
 export function Contact() {
-  const { github, linkedin, email, resume } = profile.links;
+  const { github, linkedin, email } = profile.links;
+  const { pdf, docx } = profile.resume;
   return (
     <section className="block" id="contact">
       <div className="wrap">
@@ -139,7 +120,8 @@ export function Contact() {
             <li><a href={github} {...ext}>GitHub</a></li>
             {linkedin && <li><a href={linkedin} {...ext}>LinkedIn</a></li>}
             {email && <li><a href={`mailto:${email}`}>Email</a></li>}
-            <li><a href={resume} download>Download resume</a></li>
+            <li><a href={pdf} download>Download PDF resume</a></li>
+            {docx && <li><a href={docx} download>Download Word resume</a></li>}
           </ul>
         </div>
       </div>
