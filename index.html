@@ -13,9 +13,26 @@
     <meta property="og:url" content="https://arhumjb.com/" />
     <meta property="og:title" content="Arhum Bashir, Senior Software Engineer" />
     <meta property="og:description" content="Telemetry, monitoring and alerting for healthcare systems. Built from the ground up." />
-    <!-- TODO: add a 1200x630 image at public/og.png so LinkedIn shows a preview -->
     <meta property="og:image" content="https://arhumjb.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Arhum Bashir, Senior Software Engineer and tech lead" />
     <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Arhum Bashir",
+        "url": "https://arhumjb.com/",
+        "jobTitle": "Senior Software Engineer and tech lead",
+        "worksFor": { "@type": "Organization", "name": "Providence" },
+        "sameAs": [
+          "https://github.com/Arhum24",
+          "https://www.linkedin.com/in/arhum-bashir-88a9b7156/"
+        ]
+      }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,6 +42,10 @@
     />
   </head>
   <body>
+    <noscript>
+      <h1>Arhum Bashir</h1>
+      <p>Senior Software Engineer and tech lead building telemetry, monitoring and alerting for healthcare systems. Seattle area.</p>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

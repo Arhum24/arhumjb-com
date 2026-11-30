@@ -1,5 +1,3 @@
-// All the words on the site live here. Search for TODO and replace each one.
-
 export const profile = {
   name: "Arhum Bashir",
   title: "Senior Software Engineer and tech lead",
@@ -103,6 +101,6 @@ export const openSourceContributions: OpenSourceContribution[] = [
 
 export type Article = { title: string; venue: string; date: string; href: string };
 
-// Add articles, publications and open-source contributions here.
+// Add articles and publications here.
 // Example: { title: "Title", venue: "Where it appeared", date: "2026", href: "https://..." }
 export const writing: Article[] = [];
