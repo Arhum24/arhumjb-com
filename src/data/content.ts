@@ -74,6 +74,33 @@ export const projects: Project[] = [
   },
 ];
 
+export type OpenSourceContribution = {
+  title: string;
+  project: string;
+  year: string;
+  href: string;
+  blurb: string;
+};
+
+export const openSourceContributions: OpenSourceContribution[] = [
+  {
+    title: "Add ARIA roles to the month-view grid",
+    project: "angular-calendar",
+    year: "2021",
+    href: "https://github.com/mattlewis92/angular-calendar/pull/1498",
+    blurb:
+      "Added row and gridcell semantics to calendar month views to help assistive technologies interpret the grid structure.",
+  },
+  {
+    title: "Add listbox semantics to the dropdown panel",
+    project: "ng-select",
+    year: "2023",
+    href: "https://github.com/ng-select/ng-select/pull/2199",
+    blurb:
+      "Added the listbox ARIA role to the dropdown items container, improving how assistive technologies identify the options list.",
+  },
+];
+
 export type Article = { title: string; venue: string; date: string; href: string };
 
 // Add articles, publications and open-source contributions here.

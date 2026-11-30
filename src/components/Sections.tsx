@@ -1,4 +1,4 @@
-import { profile, experience, projects, writing } from "../data/content";
+import { profile, experience, projects, openSourceContributions, writing } from "../data/content";
 
 const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 
@@ -10,6 +10,7 @@ export function Nav() {
         <ul>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#open-source">Open Source</a></li>
           <li><a href="#writing">Writing</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -74,6 +75,25 @@ export function Projects() {
               )}
               <p>{p.blurb}</p>
               <p className="stack">{p.stack.join(", ")}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+export function OpenSource() {
+  return (
+    <section className="block" id="open-source">
+      <div className="wrap">
+        <h2>Open Source</h2>
+        <ul className="rows block-body">
+          {openSourceContributions.map((contribution) => (
+            <li key={contribution.href}>
+              <a className="row-title" href={contribution.href} {...ext}>{contribution.title}</a>
+              <p>{contribution.blurb}</p>
+              <p className="stack">{contribution.project}, merged {contribution.year}</p>
             </li>
           ))}
         </ul>
