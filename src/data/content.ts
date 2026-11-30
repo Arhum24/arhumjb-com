@@ -11,6 +11,7 @@ export const profile = {
     github: "https://github.com/Arhum24",
     linkedin: "https://www.linkedin.com/in/arhum-bashir-88a9b7156/",
     email: "arhumj.b@gmail.com",
+    resume: "/Arhum-Bashir-Resume.docx",
     source: "https://github.com/Arhum24/arhumjb-com",
   },
 };
@@ -29,7 +30,7 @@ export const experience: Role[] = [
     role: "Senior Software Engineer and Tech Lead",
     org: "Providence Health and Services",
     place: "Seattle area",
-    period: "March 2024 to present",
+    period: "2024 to present",
     points: [
       "Own an enterprise observability platform built on Observe, centralizing operational telemetry from Microsoft Teams call data, ControlUp synthetic data, and SD-WAN Prometheus metrics through OpenTelemetry collectors, HTTP APIs, and Azure Function Apps with Managed Identity.",
       "Run 8 production data pipelines ingesting about 200 GB per day, onboarding roughly three teams per quarter and extending coverage to cybersecurity datasets.",

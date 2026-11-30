@@ -126,7 +126,7 @@ export function Writing() {
 }
 
 export function Contact() {
-  const { github, linkedin, email } = profile.links;
+  const { github, linkedin, email, resume } = profile.links;
   return (
     <section className="block" id="contact">
       <div className="wrap">
@@ -139,6 +139,7 @@ export function Contact() {
             <li><a href={github} {...ext}>GitHub</a></li>
             {linkedin && <li><a href={linkedin} {...ext}>LinkedIn</a></li>}
             {email && <li><a href={`mailto:${email}`}>Email</a></li>}
+            <li><a href={resume} download>Download resume</a></li>
           </ul>
         </div>
       </div>
