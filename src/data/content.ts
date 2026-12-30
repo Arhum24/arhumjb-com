@@ -75,6 +75,12 @@ export type Project = { name: string; href?: string; blurb: string; stack: strin
 
 export const projects: Project[] = [
   {
+    name: "NightShift: Local AI Agent Lab",
+    blurb:
+      "A local-first AI automation stack that combines scheduled RSS and OpenAlex research briefs, Telegram health alerts, and a chat-driven prototype workflow. n8n orchestrates local Ollama models, Qdrant memory, and containerized demos.",
+    stack: ["n8n", "Ollama", "OpenAlex", "Qdrant", "FastAPI", "Docker", "Telegram"],
+  },
+  {
     name: "pit-wall",
     href: "https://github.com/Arhum24/pit-wall",
     blurb:
