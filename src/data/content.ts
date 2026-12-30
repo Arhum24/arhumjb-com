@@ -76,15 +76,16 @@ export type Project = { name: string; href?: string; blurb: string; stack: strin
 export const projects: Project[] = [
   {
     name: "NightShift: Local AI Agent Lab",
+    href: "https://github.com/Arhum24/nightshift",
     blurb:
-      "A local-first AI automation stack that combines scheduled RSS and OpenAlex research briefs, Telegram health alerts, and a chat-driven prototype workflow. n8n orchestrates local Ollama models, Qdrant memory, and containerized demos.",
+      "A local-first AI automation stack that combines scheduled RSS and OpenAlex research briefs, Telegram health alerts, and a chat-driven prototype workflow. n8n orchestrates local Ollama models, Qdrant memory, and containerized demos. Planned: integrate Pitwall race schedules and qualifying/race-day updates.",
     stack: ["n8n", "Ollama", "OpenAlex", "Qdrant", "FastAPI", "Docker", "Telegram"],
   },
   {
     name: "pit-wall",
     href: "https://github.com/Arhum24/pit-wall",
     blurb:
-      "A Go CLI and replay engine for historical Formula 1 telemetry from OpenF1. It emits timestamp-ordered samples at adjustable speeds, as a repeatable input for observability experiments.",
+      "A Go CLI and replay engine for historical Formula 1 telemetry from OpenF1, built as repeatable input for observability experiments. Planned: track past, current, and upcoming races with dates and venues, then route qualifying and race-day stats through NightShift for scheduled updates and concise AI summaries.",
     stack: ["Go", "OpenF1", "GitHub Actions"],
   },
   {
